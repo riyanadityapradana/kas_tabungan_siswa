@@ -1,0 +1,77 @@
+/* Local minimal styling to approximate DataTables look (black & white) */
+.sdt-wrapper {
+  margin-top: 10px;
+}
+.sdt-search {
+  display: block;
+  margin-bottom: 8px;
+  padding: 6px;
+  border: 1px solid #000;
+  width: 30%;
+}
+.sdt-search {
+  max-width: 420px;
+  margin-left: auto;
+  margin-right: 0;
+}
+.table.dataTable {
+  border: 1px solid #000;
+}
+.table.dataTable thead {
+  background: #000;
+  color: #fff;
+}
+.table.dataTable thead th {
+  color: #fff;
+}
+
+/* pagination simple placeholder */
+
+.sdt-pagination {
+  margin-top: 8px;
+}
+
+/* Pagination button styles */
+.sdt-pagination {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  justify-content: flex-end;
+}
+.sdt-pagination button {
+  background: #fff;
+  color: #000;
+  border: 1px solid #000;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+.sdt-pagination button[disabled] {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.sdt-pagination button.active {
+  background: #000;
+  color: #fff;
+}
+.sdt-pagination button:hover:not([disabled]) {
+  background: #000;
+  color: #fff;
+}
+
+.sdt-info {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #000;
+}
+
+/* Responsive: on small screens make search full width */
+@media (max-width: 600px) {
+  .sdt-search {
+    max-width: 100%;
+    width: 100%;
+    margin-left: 0;
+  }
+  .sdt-pagination {
+    justify-content: center;
+  }
+}
